@@ -1,0 +1,10 @@
+node_modules/
+.env
+dist/
+
+# Prisma
+prisma/migrations/
+
+# Logs
+*.log
+npm-debug.log*
